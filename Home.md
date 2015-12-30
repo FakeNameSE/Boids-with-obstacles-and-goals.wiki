@@ -1,0 +1,3 @@
+Welcome to the pred-prey-boids wiki!
+
+The goal of this project is to implement an easily extendable and reusable (but probably not as a library) framework for boids (intelligent particles). Currently, we are still trying to get the basic boids (prey working). In the future, we would like to expand this to include predators, more environmental variables, and obstacles. We are open to help from anyone,so please participate.
