@@ -1,3 +1,3 @@
-Welcome to the pred-prey-boids wiki!
+Welcome to the boids with obstacles and a goal wiki!
 
-The goal of this project is to implement an easily extendable and reusable (but probably not as a library) framework for boids (intelligent particles). Currently, we are still trying to get the basic boids (prey working). In the future, we would like to expand this to include predators, more environmental variables, and obstacles. We are open to help from anyone,so please participate.
+The goal of this project is to implement an easily extendable and reusable (but probably not as a library) framework for boids (intelligent particles). Currently, we have a fully functional simulation of boids with obstacles to avoid and a goal (the mouse). We are more or less done with major feature development, but if anyone is interested we would be happy to restart active development. In the future, we are interested in expanding this to include predators (maybe), more environmental variables, and self-optimization. We are open to help from anyone,so please participate.
