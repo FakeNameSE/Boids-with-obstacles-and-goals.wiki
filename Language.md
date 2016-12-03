@@ -1,1 +1,1 @@
-* Python with pygame for graphics.
+* Python 3x with pygame for graphics.
